@@ -17,4 +17,5 @@ We don't want to repeat that content, _go read the original!_
 - [How to automatically deploy static web site to the hosting](http://vrepin.org/vr/JekyllDeploy) by [Vitaly Repin](https://github.com/vitalyrepin/); July 2015
 - [Jekyll Deployment methods](https://jekyllrb.com/docs/deployment-methods/)
 - [Azure Static Web Apps - First look](https://dev.to/azure/static-web-apps-first-look-3b1)
+- [The best hosting for a Vue or Nuxt app](https://vuetelemetry.com/articles/best-hosting-vue-nuxt-app): static front end vs SSR vs full Node back end, and what each needs from a host
 
